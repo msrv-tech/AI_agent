@@ -229,7 +229,7 @@ def adapt_fresh_provider_form(xml_root: Path) -> None:
 \t\tProvider_BaseUrl = \"https://gitsell.ru/api/v1\";
 \tКонецЕсли;
 \tЕсли Provider_BaseUrl = \"https://gitsell.ru/api/v1\" Тогда
-\t\tМодель = \"gpt-5.6-luna\";
+\t\tМодель = ИИА_Провайдеры.ПолучитьМодельДляЗапроса(\"\", Provider_BaseUrl);
 \tИначеЕсли Provider_BaseUrl = \"https://api.giga.chat/v1\" Тогда
 \t\tМодель = \"GigaChat-2-Pro\";
 \tИначе

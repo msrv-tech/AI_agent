@@ -1,0 +1,34 @@
+{
+  "name": "Сводка и текст выполненного запроса 1С",
+  "steps": [
+    {"action": "assertConnected"},
+    {
+      "action": "openForm",
+      "metadataKind": "commonForm",
+      "metadataName": "ИИА_Агент",
+      "targetForm": {"formName": "ОбщаяФорма.ИИА_Агент", "saveAs": "agent", "timeout": 45}
+    },
+    {"action": "selectReference", "form": "agent", "field": {"objectName": "ТекущийДиалог"}, "strategy": "typeAhead", "value": "Регрессия ИИА · сводка запроса", "onChangeWait": 2},
+    {"action": "assertField", "form": "agent", "field": {"objectName": "ТекущийДиалог"}, "contains": "Регрессия ИИА · сводка запроса"},
+    {"action": "assertElement", "form": "agent", "elementType": "group", "element": {"objectName": "ГруппаСводкиЗапроса"}, "visible": true},
+    {"action": "assertField", "form": "agent", "field": {"objectName": "СводкаЗапроса"}, "contains": "Строк: 1"},
+    {"action": "assertField", "form": "agent", "field": {"objectName": "СводкаЗапроса"}, "contains": "Справочник.ИИА_Диалоги"},
+    {"action": "assertField", "form": "agent", "field": {"objectName": "СводкаЗапроса"}, "contains": "ДАТАВРЕМЯ(2025, 5, 1)"},
+    {"action": "assertField", "form": "agent", "field": {"objectName": "СводкаЗапроса"}, "contains": "ДАТАВРЕМЯ(2025, 6, 1)"},
+    {"action": "assertField", "form": "agent", "field": {"objectName": "СводкаЗапроса"}, "contains": "&Код ="},
+    {"action": "clickElement", "form": "agent", "elementType": "decoration", "element": {"objectName": "СсылкаНаЗапрос1С"}},
+    {"action": "waitForm", "formName": "ОбщаяФорма.ИИА_Запрос1С", "saveAs": "query", "timeout": 45},
+    {"action": "assertField", "form": "query", "field": {"objectName": "ТекстЗапроса"}, "contains": "Данные.Код = &Код"},
+    {"action": "assertField", "form": "query", "field": {"objectName": "Статус"}, "contains": "Строк: 1"},
+    {"action": "inputText", "form": "query", "field": {"objectName": "ТекстЗапроса"}, "value": "ВЫБРАТЬ 1701 КАК Число ГДЕ &Код = \"__нет_строки__\"", "replace": true},
+    {"action": "click", "form": "query", "button": {"objectName": "ФормаВыполнить"}},
+    {"action": "assertField", "form": "query", "field": {"objectName": "Статус"}, "contains": "Данных по условиям нет"},
+    {"action": "closeForm", "form": "query", "onPrompt": "discard"},
+    {"action": "assertField", "form": "agent", "field": {"objectName": "СводкаЗапроса"}, "contains": "Строк: 0"},
+    {"action": "click", "form": "agent", "button": {"objectName": "Настройка"}},
+    {"action": "waitForm", "formName": "ОбщаяФорма.ИИА_Настройки", "saveAs": "settings", "timeout": 45},
+    {"action": "assertElement", "form": "settings", "elementType": "field", "element": {"objectName": "Модель"}},
+    {"action": "closeForm", "form": "settings", "onPrompt": "discard"},
+    {"action": "closeForm", "form": "agent"}
+  ]
+}

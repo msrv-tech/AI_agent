@@ -1,0 +1,35 @@
+{
+  "name": "Агент без настроенной модели и результаты запросов",
+  "steps": [
+    {"action": "assertConnected"},
+    {
+      "action": "openForm",
+      "metadataKind": "commonForm",
+      "metadataName": "ИИА_Агент",
+      "targetForm": {"formName": "ОбщаяФорма.ИИА_Агент", "saveAs": "agent", "timeout": 45}
+    },
+    {"action": "assertField", "form": "agent", "field": {"objectName": "СтрокаСтатуса"}, "contains": "Настройте подключение к модели"},
+    {"action": "click", "form": "agent", "button": {"objectName": "Отправить"}},
+    {"action": "waitForm", "formName": "ОбщаяФорма.ИИА_Настройки", "saveAs": "settings", "timeout": 45},
+    {"action": "assertElement", "form": "settings", "elementType": "field", "element": {"objectName": "Provider_BaseUrl"}},
+    {"action": "closeForm", "form": "settings", "onPrompt": "discard"},
+    {"action": "assertField", "form": "agent", "field": {"objectName": "СтрокаСтатуса"}, "contains": "Настройте подключение к модели"},
+    {"action": "closeForm", "form": "agent"},
+    {
+      "action": "openForm",
+      "metadataKind": "commonForm",
+      "metadataName": "ИИА_Запрос1С",
+      "targetForm": {"formName": "ОбщаяФорма.ИИА_Запрос1С", "saveAs": "query", "timeout": 45}
+    },
+    {"action": "inputText", "form": "query", "field": {"objectName": "ТекстЗапроса"}, "value": "ВЫБРАТЬ 1701 КАК Проверка", "replace": true},
+    {"action": "click", "form": "query", "button": {"objectName": "ФормаВыполнить"}},
+    {"action": "assertField", "form": "query", "field": {"objectName": "Статус"}, "contains": "Строк: 1"},
+    {"action": "inputText", "form": "query", "field": {"objectName": "ТекстЗапроса"}, "value": "ВЫБРАТЬ 1701 КАК Проверка ГДЕ 1 = 0", "replace": true},
+    {"action": "click", "form": "query", "button": {"objectName": "ФормаВыполнить"}},
+    {"action": "assertField", "form": "query", "field": {"objectName": "Статус"}, "contains": "Данных по условиям нет"},
+    {"action": "assertSpreadsheet", "form": "query", "field": {"objectName": "РезультатТабличныйДокумент"}, "expectedColumns": 1, "expectedRows": 1},
+    {"action": "inputText", "form": "query", "field": {"objectName": "ТекстЗапроса"}, "value": "ВЫБРАТЬ", "replace": true},
+    {"action": "click", "form": "query", "button": {"objectName": "ФормаВыполнить"}},
+    {"action": "assertField", "form": "query", "field": {"objectName": "Статус"}, "contains": "Ошибка выполнения"}
+  ]
+}
