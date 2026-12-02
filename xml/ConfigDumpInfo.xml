@@ -2,6 +2,7 @@
 <ConfigDumpInfo xmlns="http://v8.1c.ru/8.3/xcf/dumpinfo" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" format="Hierarchical" version="2.21">
 	<ConfigVersions>
 		<Metadata name="Catalog.ИИА_Диалоги" id="d9f505c8-06e8-4aa7-b342-265e8c4a6cdf" configVersion="32900b89696bea7f0449864de238c8e6f99ecf20">
+			<Metadata name="Catalog.ИИА_Диалоги.Attribute.МаскироватьПерсональныеДанные" id="2ec8cfeb-bafc-47e4-8a00-489f9785ab19"/>
 			<Metadata name="Catalog.ИИА_Диалоги.TabularSection.План" id="083548f0-60ca-44f4-aa9e-d8dece41a48e"/>
 			<Metadata name="Catalog.ИИА_Диалоги.Attribute.ДатаСоздания" id="1409178b-921d-4834-a284-c64f488241ab"/>
 			<Metadata name="Catalog.ИИА_Диалоги.TabularSection.План.Attribute.Задача" id="2714da14-cdf4-4648-a6ea-ea509b16ae8c"/>
@@ -72,6 +73,8 @@
 		<Metadata name="CommonModule.ИИА_DialogLog.Module" id="550a8b6d-a4db-4f27-a18d-10d3957e8ef4.0" configVersion="beacda19020e4914d2dcf8d1e4e35fc4e0d69e7e"/>
 		<Metadata name="CommonModule.ИИА_DialogStorage" id="30aa4d17-f5d8-4664-b1ff-21361acd88d4" configVersion="2a230f8bff93a1be0e75723ee252284b470ebb01"/>
 		<Metadata name="CommonModule.ИИА_DialogStorage.Module" id="30aa4d17-f5d8-4664-b1ff-21361acd88d4.0" configVersion="2cc360ca0a27d44e950623cb68426406868b83b0"/>
+		<Metadata name="CommonModule.ИИА_МаскировкаПДн" id="d40e97fa-ebfd-41ce-b08d-4e683c333179" configVersion="7a6d5ca78087094e2c30816ecc33e87bf998db35"/>
+		<Metadata name="CommonModule.ИИА_МаскировкаПДн.Module" id="d40e97fa-ebfd-41ce-b08d-4e683c333179.0" configVersion="4730ecc6f4727ded3a7c9d8e5a5bb8c954a608a7"/>
 		<Metadata name="CommonModule.ИИА_GitsellСервер" id="e0f98cc6-de35-4d40-973c-4e95bd532eb4" configVersion="3f6e870de0343511a721b26d077c4590e307388f"/>
 		<Metadata name="CommonModule.ИИА_GitsellСервер.Module" id="e0f98cc6-de35-4d40-973c-4e95bd532eb4.0" configVersion="265b98c1cabd358ba1e6de104e51b55b44aa7f17"/>
 		<Metadata name="CommonModule.ИИА_RAG_Индексатор" id="a8e36cfc-42be-43f7-9ffa-0fb799793252" configVersion="d03ae63d632c62d081d457363e612a15f103af64"/>
@@ -211,6 +214,14 @@
 			<Metadata name="InformationRegister.ИИА_ДанныеДиалогов.Dimension.Диалог" id="a7606f99-c8ce-4870-8939-db6e1dda7405"/>
 			<Metadata name="InformationRegister.ИИА_ДанныеДиалогов.Resource.ОркестраторВключен" id="b2d3e4f5-6a7b-4c8d-9e0f-1a2b3c4d5e6f"/>
 		</Metadata>
+		<Metadata name="InformationRegister.ИИА_ПоставщикиНоменклатура" id="fdf221e9-f71f-48e3-904e-56302ed36ac1" configVersion="021b401941ea2e640c112b3fe08d1d9f193fdddc">
+			<Metadata name="InformationRegister.ИИА_ПоставщикиНоменклатура.Resource.ИдентификаторНоменклатуры" id="f690fe81-a04b-4064-8a2e-e35f98b33a32"/>
+			<Metadata name="InformationRegister.ИИА_ПоставщикиНоменклатура.Dimension.Ключ" id="c2962b86-5204-4073-9ab4-aaded29e82a9"/>
+		</Metadata>
+		<Metadata name="InformationRegister.ИИА_ПсевдонимыПДн" id="bec86187-f250-4986-a3ff-28db52a0c0f0" configVersion="4d21a8985dd1c9067bac6f801a96c0eca61a6233">
+			<Metadata name="InformationRegister.ИИА_ПсевдонимыПДн.Resource.ХранилищеЗначения" id="757308f1-7521-46ed-83ad-811a753d0b61"/>
+			<Metadata name="InformationRegister.ИИА_ПсевдонимыПДн.Dimension.Диалог" id="fc59f8f2-2b8a-48f9-9d75-fa3566780455"/>
+		</Metadata>
 		<Metadata name="InformationRegister.ИИА_Логи" id="0357947f-2ffe-4da6-b06f-27cd35c60913" configVersion="fe4ce083eef1d3a907ca3d71c69c18e06cdba610">
 			<Metadata name="InformationRegister.ИИА_Логи.Resource.Дата" id="181b6eb9-89c0-4e16-b15a-34ebfaf5f361"/>
 			<Metadata name="InformationRegister.ИИА_Логи.Dimension.Диалог" id="35314035-263b-44f7-992e-c75fd7744834"/>
@@ -220,6 +231,8 @@
 			<Metadata name="InformationRegister.ИИА_Логи.Dimension.Роль" id="e09a4e5c-a704-4b4b-bb9e-05731c69319f"/>
 		</Metadata>
 		<Metadata name="InformationRegister.ИИА_НастройкиПользователей" id="5d9efe1e-6613-4375-9116-d44fa6db7292" configVersion="e77bc10da0472f289d6cb525ff574ff90e672a13">
+			<Metadata name="InformationRegister.ИИА_НастройкиПользователей.Resource.МаскироватьПерсональныеДанные" id="20c788f3-7df7-463f-a231-c08989ff88d0"/>
+			<Metadata name="InformationRegister.ИИА_НастройкиПользователей.Resource.РазрешитьДокументыЛокальномуПровайдеру" id="9e28831f-f526-44f5-82dc-1827c4305f10"/>
 			<Metadata name="InformationRegister.ИИА_НастройкиПользователей.Resource.email" id="0bd4fc27-a80d-4003-bfac-ef499faa4323"/>
 			<Metadata name="InformationRegister.ИИА_НастройкиПользователей.Resource.РежимОтладки" id="13523ca2-e036-4c2a-907f-cbb42d4a1ef9"/>
 			<Metadata name="InformationRegister.ИИА_НастройкиПользователей.Resource.Provider_BaseUrl" id="5f9cc5ce-1ac7-4c59-9d9e-b58614ce3403"/>

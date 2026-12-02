@@ -157,6 +157,30 @@
 					<ContextMenu name="ЛимитТокеновНаЗапускКонтекстноеМеню" id="41"/>
 					<ExtendedTooltip name="ЛимитТокеновНаЗапускРасширеннаяПодсказка" id="42"/>
 				</InputField>
+				<CheckBoxField name="МаскироватьПерсональныеДанные" id="53">
+					<DataPath>МаскироватьПерсональныеДанные</DataPath>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Применяется к новым диалогам. Для явной маскировки в сообщении используйте [ПДн: значение]. При распознавании PDF и изображения передаются в сервис распознавания GitSell, если он подключён.</v8:content>
+						</v8:item>
+					</ToolTip>
+					<CheckBoxType>Auto</CheckBoxType>
+					<ContextMenu name="МаскироватьПерсональныеДанныеКонтекстноеМеню" id="54"/>
+					<ExtendedTooltip name="МаскироватьПерсональныеДанныеРасширеннаяПодсказка" id="55"/>
+				</CheckBoxField>
+				<CheckBoxField name="РазрешитьДокументыЛокальномуПровайдеру" id="56">
+					<DataPath>РазрешитьДокументыЛокальномуПровайдеру</DataPath>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>При распознавании отправляет исходный файл модели на localhost или по частному IPv4-адресу. Включайте только для своего сервера, которому разрешено получать документы.</v8:content>
+						</v8:item>
+					</ToolTip>
+					<CheckBoxType>Auto</CheckBoxType>
+					<ContextMenu name="РазрешитьДокументыЛокальномуПровайдеруКонтекстноеМеню" id="57"/>
+					<ExtendedTooltip name="РазрешитьДокументыЛокальномуПровайдеруРасширеннаяПодсказка" id="58"/>
+				</CheckBoxField>
 			</ChildItems>
 		</UsualGroup>
 	</ChildItems>
@@ -258,6 +282,28 @@
 					<v8:Length>0</v8:Length>
 					<v8:AllowedLength>Variable</v8:AllowedLength>
 				</v8:StringQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="МаскироватьПерсональныеДанные" id="12">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Маскировать персональные данные</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="РазрешитьДокументыЛокальномуПровайдеру" id="13">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Передавать документы локальному провайдеру</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
 			</Type>
 		</Attribute>
 	</Attributes>

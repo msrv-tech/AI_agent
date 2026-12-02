@@ -62,7 +62,7 @@
 				<xr:Item xsi:type="xr:MDObjectRef">Role.ИИА_ОсновнаяРоль</xr:Item>
 			</DefaultRoles>
 			<Vendor />
-			<Version>0.9.13</Version>
+			<Version>0.9.14</Version>
 			<DefaultStyle />
 			<BriefInformation />
 			<DetailedInformation />
@@ -90,6 +90,7 @@
 			<CommonModule>ИИА_TypedPlan</CommonModule>
 			<CommonModule>ИИА_Вложения</CommonModule>
 			<CommonModule>ИИА_DialogStorage</CommonModule>
+			<CommonModule>ИИА_МаскировкаПДн</CommonModule>
 			<CommonModule>ИИА_RuntimeЖурнал</CommonModule>
 			<CommonModule>ИИА_DialogLog</CommonModule>
 			<CommonModule>ИИА_AIInvocation</CommonModule>
@@ -140,6 +141,8 @@
 			<InformationRegister>ИИА_СтатусИндексаRAG</InformationRegister>
 			<InformationRegister>ИИА_Логи</InformationRegister>
 			<InformationRegister>ИИА_ДанныеДиалогов</InformationRegister>
+			<InformationRegister>ИИА_ПсевдонимыПДн</InformationRegister>
+			<InformationRegister>ИИА_ПоставщикиНоменклатура</InformationRegister>
 			<InformationRegister>ИИА_Скилы</InformationRegister>
 		</ChildObjects>
 	</Configuration>
