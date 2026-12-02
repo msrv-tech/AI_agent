@@ -414,6 +414,12 @@
 					<ShowTitle>true</ShowTitle>
 					<ExtendedTooltip name="ГруппаПланРасширеннаяПодсказка" id="135"/>
 					<ChildItems>
+						<Button name="СверитьПозиции" id="550">
+							<Type>UsualButton</Type>
+							<Visible>false</Visible>
+							<CommandName>Form.Command.СверитьПозиции</CommandName>
+							<ExtendedTooltip name="СверитьПозицииРасширеннаяПодсказка" id="551"/>
+						</Button>
 						<LabelDecoration name="ЗаголовокСсылкиНаОбъектыПравая" id="500">
 							<Visible>false</Visible>
 							<Title formatted="false">
@@ -1364,6 +1370,15 @@
 		</Attribute>
 	</Attributes>
 	<Commands>
+		<Command name="СверитьПозиции" id="16">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Сверить позиции</v8:content>
+				</v8:item>
+			</Title>
+			<Action>СверитьПозиции</Action>
+		</Command>
 		<Command name="Отправить" id="1">
 			<Title>
 				<v8:item>

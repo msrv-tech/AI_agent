@@ -12,6 +12,8 @@
 	Начало = "--" + Граница + ПереводСтроки
 		+ "Content-Disposition: form-data; name=""file_policy""" + ПереводСтроки + ПереводСтроки
 		+ "FILE_LOCAL_ONLY" + ПереводСтроки + "--" + Граница + ПереводСтроки
+		+ "Content-Disposition: form-data; name=""include_review_images""" + ПереводСтроки + ПереводСтроки
+		+ "true" + ПереводСтроки + "--" + Граница + ПереводСтроки
 		+ "Content-Disposition: form-data; name=""file""; filename=""" + Файл.Имя + """" + ПереводСтроки
 		+ "Content-Type: " + Файл.Тип + ПереводСтроки + ПереводСтроки;
 	Части = Новый Массив;
